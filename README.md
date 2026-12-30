@@ -1,65 +1,47 @@
-# ECHOES OF THE LAST WORLD
+# ECHOES OF THE LAST WORLD — أصداء العالم الأخير
 
 **THE WORLD IS ALIVE. THE WORLD REMEMBERS.**
 
-A browser-playable prototype of an open-world action / survival / mystery / horror / sci-fi game. Civilization has collapsed after a phenomenon known as **THE SILENCE**, mysterious signals are emerging from forgotten places, and something in the world is watching the player — and learning.
+لعبة عالم مفتوح في المتصفح مصممة للهاتف الأفقي: مدينة ساحلية حية مستوحاة من أجواء عنابة، وخمسة عوالم مربوطة ببوابات — المدينة، الغابة، المحيط، الريف، وحدود الفضاء. البطل مبني من ورقة شخصية صاحب المشروع: وجهه الحقيقي، شعره الرمادي، قميصه البيج، شورت الكارغو والصندل الأسود.
 
-This repository contains the playable prototype produced in WorkBuddy with MiniMax-M4 from the original game concept. It is a single self-contained HTML file with three.js inlined, so it can run locally in a modern browser without a build step.
+## العب الآن
 
-## Play locally
+افتح `index.html` في متصفح حديث، أو العب من GitHub Pages:
+https://koreaone10-del.github.io/echoes-of-the-last-world/
 
-Open `index.html` in a modern browser, choose **New expedition**, select a character and region, then choose **Begin the investigation**.
+على الهاتف: العب أفقياً، واضغط «ملء الشاشة» لتجربة كاملة.
 
-If the browser blocks pointer lock in an embedded preview, click the game canvas to capture the mouse or drag to look around.
+## التحكم
 
-## Controls
-
-| Input | Action |
+| الإدخال | الفعل |
 | --- | --- |
-| `W` `A` `S` `D` | Move |
-| Mouse | Look |
-| `Shift` | Sprint |
-| `Space` | Jump |
-| `V` | Switch first-person / third-person camera |
-| `E` | Interact |
-| `Q` | Radar ping |
-| `F` | Resonance pulse |
-| `J` | Missions |
-| `C` | Codex |
-| `N` | Memory |
-| `M` | Atlas |
-| `P` | Profile |
-| `Esc` | Settings / sandbox options |
+| عصا الحركة (يسار) | المشي والجري / توجيه المركبة والوقود |
+| سحب يمين الشاشة | النظر حولك |
+| اقفز / تفاعل / نبضة / كاميرا / اركض | أزرار لمس كبيرة يمين الشاشة |
+| لكمة / أطلق + ذخيرة | قتال بالأسلحة (زر «سلاح» للتبديل) |
+| متجر ملابس | شراء ولبس الأزياء والمعدات بالدينار |
+| وقود / فرامل / منبّه / أضواء / اخرج | قيادة المركبات والطائرة |
+| WASD + الفأرة | الحركة والقيادة على الكمبيوتر |
+| Shift / Space / V / E / F / G / R / Q | ركض / قفز / كاميرا / تفاعل / نبضة / إطلاق / ذخيرة / تبديل سلاح |
 
-## Included in this prototype
+## ما هو موجود في v3
 
-- Five seeded worlds: City, Forest, Ocean, Countryside and Space Frontier
-- First-person and third-person camera switching
-- Dynamic 24-hour cycle, four seasons and changing weather
-- Procedural mission generation across multiple mission categories
-- Mystery documents, story chapters and competing explanations
-- World-memory: site visits, echoes, consequence decisions and wanderers
-- **The Watcher** / Observed system
-- Character selection, progression levels and local profile saving
-- Offline-oriented single-file build with a simulated sync queue
+- **ناس المدينة:** 10 شخصيات متمايزة (نساء ورجال، حجاب وشعر طويل ولحى وبشرة وملابس مختلفة) يمشون على الأرصفة بحركة مشي كاملة، بأسماء وأدوار عربية. اقترب واضغط «تفاعل» للكلام: اسأل عن الإشارة، اطلب عملاً، تاجر، وهم يتذكرونك.
+- **اقتصاد ورتب:** مال بالدينار + خبرة + رتب (مستكشف مبتدئ ← عميل ميداني ← ناجٍ من النخبة ← محقق العالم ← مستكشف أسطوري ← الرحلة الأبدية). مهام مدفوعة: مسح إشارة، جمع شظية، وثيقة، توصيل طرد، إنقاذ ناجٍ، تطهير ظلال، وقيادة إلى هدف — كلها بأجر وخبرة وإيصال عند الإتمام.
+- **متجر وملابس:** 6 أزياء (الأصلي البيج، تكتيكي أسود، جينز أزرق، أبيض طويل، عامل ميناء، سائق سباق بقناع) تُشترى وتُلبس فعلياً على البطل، مع ذخيرة وعلاج وترقية مركبات. كل شيء محفوظ في الجهاز.
+- **قتال وأسلحة:** قبضات، هراوة، مسدس، بندقية، نبضة رنين — مع علامة تصويب، وميض وخطوط رصاص، ذخيرة وإعادة تجهيز، أعداء ظلال وطائرات مسيّرة معادية بأشرطة صحة تطلق النار عليك. العنف موجه للظلال والمسيّرات فقط؛ الناس للكلام والتجارة.
+- **مركبات تُقاد فعلاً:** دراجة هوائية، دراجة نارية، سيارة، شاحنة ميناء، وطائرة صغيرة من مدرج المدينة (إقلاع وهبوط وارتفاع). دخول وخروج بزر التفاعل، عداد سرعة، منبّه وأضواء، عجلات تدور وتتوجّه، دخان عادم، اصطدامات خفيفة، وسيارات مرور تتحرك في الشوارع بأضواء ليلية.
+- **أجواء:** دخان مداخن وحطام مشتعل، غبار، طيور تحلّق، غيوم متحركة، بقع طرق مبللة عاكسة، لافتات عربية كبيرة واضحة (صيدلية، سوق المدينة، ميناء عنابة، مطار عنابة، مقهى البحر، فندق عنابة)، صوت محيطي ومحرك مولّد مع زر كتم.
+- **من v2:** بطل بصور حقيقية من ورقة الشخصية، مدينة مفصلة، خمسة عوالم ببوابات، ليل/نهار وفصول وطقس، شظايا ووثائق، ذاكرة عالم وحفظ تقدم، واجهة عربية أفقية بأزرار لمس كبيرة وجودة سلسة افتراضياً للهواتف الاقتصادية.
 
-## Honest limitations
+## صدق الحدود
 
-This is a playable prototype, not a complete Android, Unreal Engine 5 or Unity 6 game.
+هذه لعبة متصفح تعمل على هاتف اقتصادي مثل Galaxy A05s، وليست GTA 6 ولا Unreal Engine 5 ولا واقعية فوتوغرافية AAA: لا لعب جماعي حقيقي بعد، لا حفظ سحابي، والرسوم ثلاثية الأبعاد مصممة بأسلوب واقعي مبسّط (stylized-realistic) للسلاسة أولاً. الطموح AAA في الأنظمة — ناس وكلام واقتصاد وقتال ومركبات وطيران — داخل حدود ما يتحمله متصفح الهاتف بسلاسة.
 
-Not included yet:
+## الملفات
 
-- Real online multiplayer
-- Server validation or cloud saves
-- Billing / monetization systems
-- Console-grade rendering
-- Native Android packaging
-
-Graphics are deliberately low-poly so the core systems remain readable and the prototype stays lightweight.
-
-## Project identity
-
-- **Name:** ECHOES OF THE LAST WORLD
-- **Tagline:** THE WORLD IS ALIVE. THE WORLD REMEMBERS.
-- **Genre:** Open-World Action / Survival / Mystery / Horror / Sci-Fi
-- **Core promise:** Every time you enter the game, something new is waiting for you. Every location hides a story. Every discovery opens another door.
+- `index.html` — اللعبة كاملة v3 (واجهة + محرك اللعب)
+- `assets/three.min.js` — مكتبة Three.js محلية (تعمل دون اتصال بعد التحميل)
+- `assets/hero-*.png/jpg`، `assets/torso-*.png`، `assets/shorts-*.png`، `assets/hair.jpg` — قصاصات البطل من ورقة الشخصية
+- `index-v2.html` — النسخة الثانية محفوظة للمقارنة
+- `index-v1-workbuddy.html` — النسخة الأولى (نموذج WorkBuddy) محفوظة للمقارنة
